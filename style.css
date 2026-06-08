@@ -9,6 +9,7 @@ body{
     color: white;
     padding-left: 10%;
     padding-right: 10%;
+    padding-bottom: 2%;
 }
 ul{
     list-style: none;
@@ -30,4 +31,19 @@ a{
 .logo{
     font-size: large;
     font-weight: 700;
+}
+.header_bottom{
+    display:flex;
+    justify-content: space-between;
+    margin-top: 7%;
+    margin-bottom: 7%;
+    align-items: center;
+
+}
+.imghead{
+    width: 520px;
+    height: 240px;
+}
+.header_btm_lf{
+    max-width: 500px;
 }
