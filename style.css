@@ -100,9 +100,15 @@ a{
 }
 .section_three{
     background-color: #e7e5eb;
-
+    padding: 10% 20%;
+    color: #1f2937;
 }
 .insp{
-        font-size: 36px;
-    color: #1f2937;
+    font-size: 36px;
+     font-weight: 300;
+}
+.srs{
+    font-size: 18px;
+    font-weight: bold;    
+    text-align: end;    
 }
