@@ -50,7 +50,7 @@ a{
 .sign{
     background-color:dodgerblue;
     color: white;
-    width: 100px;
+    width: 120px;
     height: 30px;
     border: 1px solid royalblue;
     border-radius: 8px;
@@ -98,9 +98,10 @@ a{
      height: 100%;
      border-radius: 16px;
 }
+      /*the end of section two*/
 .section_three{
     background-color: #e7e5eb;
-    padding: 10% 20%;
+    padding: 7% 20%;
     color: #1f2937;
 }
 .insp{
@@ -111,4 +112,18 @@ a{
     font-size: 18px;
     font-weight: bold;    
     text-align: end;    
+}
+.section_four{
+    padding: 7% 20%
+}
+.blue_box{
+    width: 100%;
+    height: 100%;
+    background-color:dodgerblue;
+    color: white;
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding: 5% 10% 5% 10%;
+    display: flex;
+    justify-content: space-between;
 }
