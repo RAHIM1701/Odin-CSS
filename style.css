@@ -135,4 +135,6 @@ a{
     justify-content: center;
     align-items: center;
     color: white;
+    height: 70px;
+    width: 100%;
 }
