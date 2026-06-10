@@ -55,7 +55,8 @@ a{
     border: 1px solid royalblue;
     border-radius: 8px;
     font-weight: 700;
-    cursor: pointer;    
+    cursor: pointer; 
+    flex-shrink: 0;   
 }
     /*the end of header*/
 .section_two{
@@ -126,4 +127,12 @@ a{
     padding: 5% 10% 5% 10%;
     display: flex;
     justify-content: space-between;
+    gap: 20px;
+}
+.footer{
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
 }
