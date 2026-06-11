@@ -29,13 +29,14 @@ a{
     padding-top: 5px;
 }
 .logo{
-    font-size: large;
+    font-size: 48px;
     font-weight: 700;
+    margin: 0;
 }
 .header_bottom{
     display:flex;
     justify-content: space-between;
-    margin-top: 7%;
+    margin-top: 5%;
     margin-bottom: 7%;
     align-items: center;
 
@@ -50,7 +51,7 @@ a{
 .sign{
     background-color:dodgerblue;
     color: white;
-    width: 120px;
+    width: 180px;
     height: 30px;
     border: 1px solid royalblue;
     border-radius: 8px;
